@@ -7,3 +7,5 @@ An improved lua rtos sdk for Esp32 and Esp8266.
 Our Kickstarter campaign is alive! [Our Kickstarter Campaign](https://www.kickstarter.com/projects/857552561/luanode-for-esp8266-and-esp32) 
 
 If you back for our project, we'll be very appreciated!
+
+Choose from the list of Pages on the sidebar to the right:
