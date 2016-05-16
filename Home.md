@@ -1,3 +1,3 @@
-Welcome to the esp-lua-sdk wiki!
+Welcome to the LuaNode sdk wiki!
 
-A lua-rtos-sdk for esp8266.
+An improved lua rtos sdk for Esp32 and Esp8266.
