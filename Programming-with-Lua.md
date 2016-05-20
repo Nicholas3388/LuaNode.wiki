@@ -1,3 +1,11 @@
+# How to use `node` module
+
+## Restart your device
+
+```lua
+node.restart()
+```
+
 # How to use `file` module
 
 ## Create a file on file system (SPIFFS)
@@ -25,3 +33,15 @@ file.open("yourFile","a")
 file.write("Your content here")
 file.close()
 ```
+
+# How to use `template` module
+
+## Test
+
+The template module is a sample to show users how to create their own module. Invoke the `start` and `stop` method to test.
+
+```lua
+template.start()
+template.stop()
+```
+
