@@ -1,3 +1,5 @@
+# Add your module
+
 To add your own module is easy. Just follow the steps below:
 
 * Add the module source code to the path: LuaNode_Esp32/components/modules
@@ -24,6 +26,20 @@ static const LUA_REG_TYPE my_module_map[] = {
 	{ LNILKEY, LNILVAL }
 };
 ```
+
+The implementation of your method:
+
+```c
+void my_module_start(void) {
+    printf("My module start\n");
+}
+
+void my_module_stop(void) {
+    printf("My module stop\n");
+}
+```
+
+The methods only output test message.
 
 After adding your module, you can invoke them in Lua like this: 
 
