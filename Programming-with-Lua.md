@@ -29,7 +29,7 @@ file.close()
 ## Append something new to an existing file
 
 ```lua
-file.open("yourFile","a")
+file.open("yourFile.lua","a")
 file.write("Your content here")
 file.close()
 ```
@@ -37,7 +37,7 @@ file.close()
 ## Remove file from file system
 
 ```lua 
-file.remove("yourFile")
+file.remove("yourFile.lua")
 ```
 
 # How to use `template` module
