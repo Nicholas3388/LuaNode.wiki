@@ -34,6 +34,12 @@ file.write("Your content here")
 file.close()
 ```
 
+## Remove file from file system
+
+```lua 
+file.remove("yourFile")
+```
+
 # How to use `template` module
 
 ## Test
