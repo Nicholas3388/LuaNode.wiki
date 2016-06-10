@@ -40,6 +40,14 @@ file.close()
 file.remove("yourFile.lua")
 ```
 
+# How to encode/decode with `cjson` module
+
+```lua
+encodeString = cjson.encode({key1=value1, key2=value2})
+print(encodeString)  -- {'key1':'value1', 'key2':'value2'}
+decodeResult = cjson.decode(encodeString)
+```
+
 # How to use `template` module
 
 ## Test
