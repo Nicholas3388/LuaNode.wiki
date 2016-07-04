@@ -48,6 +48,16 @@ print(encodeString)  -- {'key1':'value1', 'key2':'value2'}
 decodeResult = cjson.decode(encodeString)
 ```
 
+# How to use base64
+
+The `utils` module contains some useful tools, such as base64, date tool, etc. More useful tools will be added to this module, then user can invoke them from this module.
+
+```lua
+str = "hello world";
+encrypt = utils.base64_encode(str);
+decrypt = utils.base64_decode(encrypt);
+```
+
 # How to use `template` module
 
 ## Test
