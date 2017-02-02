@@ -29,9 +29,18 @@ For `ESP8266`:
 
 For `ESP32`:
 
+* bootloader.bin --> 0x1000
+* partitions-LuaNode.bin --> 0x8000
+* LuaNode.bin --> 0x10000
+
+`Note: If you want to flash the firmware we provided (Only one bin file), such as _LuaNode_201701180951.bin_, the 
+only one bin file flash started from 0x1000`
+
+For `ESP31B`:
+
 * blank.bin --> 0xfe000
 * boot.bin --> 0x00000
 * drom0.bin --> 0x04000
 * irom0_flash.bin --> 0x40000
 
-`Note: The baudrate to flash for Esp32 must be 230400, while the default baudrate for Esp8266 is 115200, this can be changed.`
+`Note: The baudrate to flash for Esp31B must be 230400, while the default baudrate for Esp8266 is 115200, this can be changed.`
