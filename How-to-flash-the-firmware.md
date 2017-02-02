@@ -12,7 +12,7 @@ You can also use `esptool` to flash the bin files on Linux, instead of Espressif
 
 For `ESP32`:
 
-Download the flash tool (for Esp32) [HERE](https://www.dropbox.com/s/mvd84fgfu8imbro/ESP31_FLASH_DOWNLOAD_TOOL_V1.0.1.zip?dl=0).
+Download the official Flash Download Tools V3.4.4 [HERE](http://espressif.com/en/support/download/other-tools).
 
 ![github](http://ww1.sinaimg.cn/mw690/999babe3gw1f3sq1jtx5ij20jv0i5qa0.jpg "Flash tool for Esp32")
 
